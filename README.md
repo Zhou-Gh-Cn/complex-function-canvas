@@ -1,5 +1,7 @@
 # 复变函数画布 · Complex Function Canvas
 
+> 当前版本：**v1.0.0**
+
 一个单文件、零依赖的复数函数可视化工具：打开网页即可输入任意复变函数，查看色相图与三维曲面。
 
 **在线使用：** https://zhou-gh-cn.github.io/complex-function-canvas/
